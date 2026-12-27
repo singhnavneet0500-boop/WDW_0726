@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naitik Singh</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .outer {
+            width: 100%;
+            text-align: center;
+        }
+
+        #shop-name {
+            background-color: #222;
+            color: white;
+            padding: 15px;
+            margin: 0 0 20px 0;
+            font-size: 36px;
+        }
+
+        #product-container {
+            background-color: white;
+            width: 440px;
+            max-width: calc(100% - 30px);
+            margin: 25px auto 0;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+            text-align: left;
+        }
+
+        #product-image img {
+            width: 100%;
+            height: 223px;
+            object-fit: contain;
+            background-color: #f1f1f1;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+
+        #product-container h3 {
+            font-size: 20px;
+            margin: 12px 0 8px;
+        }
+
+        #product-container p {
+            color: #666;
+            font-size: 15px;
+            margin: 8px 0 12px;
+        }
+
+        .price {
+            margin-bottom: 16px;
+        }
+
+        #final-price {
+            color: #087443;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        #cut {
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 10px;
+            font-size: 16px;
+        }
+
+        #add-to-cart {
+            width: 100%;
+            padding: 12px;
+            background-color: #0665c9;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #add-to-cart:hover {
+            background-color: #004fa3;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="outer">
+
+        <h2 id="shop-name">Shopeasy</h2>
+
+        <br><br>
+
+        <div id="product-container">
+
+            <div id="product-image">
+                <img
+                    src="https://www.bing.com/th/id/OIP.bD3dT2CazF4__z4TJVz8FQHaHR?w=193&h=189&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=ImgAns&rm=2"
+                    alt="T-shirt">
+            </div>
+
+            <br><br>
+
+            <h3>Classis Cotton T-Shirt</h3>
+
+            <p>
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.
+            </p>
+
+            <div class="price">
+                <span id="final-price">₹799</span>
+                <span id="cut">₹1,199</span>
+                <br>
+            </div>
+
+            <button id="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
